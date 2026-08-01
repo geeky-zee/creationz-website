@@ -1,4 +1,5 @@
-![Website Preview](CreatioZ/public/images/creationz.png)
+![Website Preview]<img width="1302" height="632" alt="creationz" src="https://github.com/user-attachments/assets/367823cc-8da7-4d6e-b1f1-1929e71bf79d" />
+
 
 # Creationz
 
