@@ -1,4 +1,4 @@
-![Website Preview](CreatioZ\public\images\creationz.png)
+![Website Preview](CreatioZ/public/images/creationz.png)
 
 # Creationz
 
