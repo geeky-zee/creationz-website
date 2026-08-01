@@ -1,0 +1,260 @@
+/* Container Setup */
+.about-container {
+  background-color: #000000;
+  color: #ffffff;
+  min-height: 100vh;
+  padding: 7rem 4rem 4rem 4rem;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+/* --- Top Header Alignment & Sizes Adjusted --- */
+.about-nav-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 2rem 4rem; /* Adjusted slightly down for proportional alignment */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+  box-sizing: border-box;
+}
+
+/* Made Logo Thoda Chota to match other sub-pages precisely */
+.brand-logo.clickable-logo {
+  font-size: 1.7rem; /* Changed from 2.1rem to standard 1.7rem */
+  font-weight: 800;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: -0.5px;
+  cursor: pointer !important;
+  display: inline-block;
+  user-select: none;
+}
+
+.brand-logo.clickable-logo:hover {
+  opacity: 0.9;
+}
+
+.logo-accent {
+  color: #ff52b9;
+}
+
+/* Made Button Dimensions match other pages precisely */
+.back-home-btn.glow-animate-btn {
+  background: #000000;
+  border: 1px solid rgba(255, 82, 185, 0.35);
+  color: #ffffff;
+  padding: 0.45rem 1.15rem; /* Reduced padding slightly for perfect sizing */
+  border-radius: 9999px;
+  font-size: 0.82rem; /* Reduced font size from 0.88rem */
+  font-weight: 600;
+  cursor: pointer !important;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  position: relative;
+  box-shadow: 0 0 8px rgba(255, 82, 185, 0.15);
+  transition: all 0.3s ease-in-out;
+}
+
+.back-home-btn.glow-animate-btn:hover {
+  border-color: #ff52b9;
+  box-shadow: 0 0 15px rgba(255, 82, 185, 0.65), 0 0 4px rgba(124, 58, 237, 0.4);
+  transform: translateY(-1px);
+}
+
+/* --- Responsive Scroll Animation Engine --- */
+.scroll-reveal-item {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity 0.7s cubic-bezier(0.25, 1, 0.5, 1), 
+              transform 0.7s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* Reveal State trigger classes */
+.scroll-reveal-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Hero Text Structure */
+.about-hero {
+  text-align: center;
+  max-width: 750px;
+  margin: 1.5rem auto 3rem auto;
+}
+
+.badge-tag {
+  background: rgba(162, 28, 175, 0.1);
+  border: 1px solid rgba(162, 28, 175, 0.25);
+  color: #d946ef;
+  padding: 0.4rem 1.2rem;
+  border-radius: 9999px;
+  font-size: 0.72rem;
+  letter-spacing: 2px;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 1.2rem;
+}
+
+.about-title {
+  font-size: 3.2rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+  letter-spacing: -0.5px;
+  line-height: 1.15;
+}
+
+.highlight-text {
+  color: #ff52b9;
+}
+
+.about-description {
+  color: #a1a1aa;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+/* --- Team Layout Structure (Rest Untouched) --- */
+.team-section {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.team-section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 2.2rem;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 2rem;
+  justify-content: center;
+}
+
+.team-card {
+  background: rgba(18, 14, 24, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  border-radius: 14px;
+  padding: 2.2rem 1.6rem;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.team-card:hover {
+  border-color: rgba(255, 82, 185, 0.3);
+  box-shadow: 0 12px 35px rgba(255, 82, 185, 0.08);
+  transform: translateY(-5px);
+  transition: all 0.3s ease;
+}
+
+.image-wrapper {
+  width: 95px;
+  height: 95px;
+  margin: 0 auto 1.2rem auto;
+  border-radius: 50%;
+  padding: 2.5px;
+  background: linear-gradient(135deg, #ff52b9 0%, #7c3aed 100%);
+}
+
+.round-avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  background: #000000;
+}
+
+.member-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.member-role {
+  color: #ff52b9;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.member-detail {
+  color: #94a3b8;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+  height: 2.8rem;
+}
+
+.member-footer-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0.5rem;
+  margin-top: 1rem;
+}
+
+.portfolio-action-link {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 0.5rem 1.1rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.portfolio-action-link:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: #ffffff;
+}
+
+.social-icon-group {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.social-circle-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #a1a1aa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.social-circle-icon.linkedin-color:hover {
+  background: rgba(0, 119, 181, 0.1);
+  border-color: #0077b5;
+  color: #0077b5;
+  box-shadow: 0 0 10px rgba(0, 119, 181, 0.3);
+}
+
+.social-circle-icon.github-color:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: #ffffff;
+  color: #ffffff;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+@media (max-width: 768px) {
+  .about-container { padding: 6rem 1.5rem 3rem 1.5rem; }
+  .about-nav-header { padding: 1.8rem 1.5rem; }
+  .brand-logo.clickable-logo { font-size: 1.5rem; }
+}

@@ -1,0 +1,97 @@
+/* ==========================================================================
+   DESKTOP BASE DESIGN (Aapka original symmetrical structure)
+   ========================================================================== */
+
+.dev-console {
+    max-width: 1200px;
+    margin: 120px auto;
+    padding: 0 30px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.console-card {
+    text-align: center;
+    padding: 35px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: white;
+    
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), 
+                box-shadow 0.4s ease, 
+                border-color 0.4s ease;
+}
+
+.console-card:hover {
+    transform: translateY(-10px) !important; 
+    border-color: rgba(184, 76, 255, 0.4);
+    box-shadow: 0 10px 30px rgba(184, 76, 255, 0.25), 
+                0 0 15px rgba(255, 60, 172, 0.15);
+    cursor: default;
+}
+
+.console-card h2 {
+    font-size: 40px;
+    color: #b84cff;
+    margin: 0 0 10px 0;
+    font-weight: 800;
+}
+
+.console-card p {
+    color: #bdbdbd;
+    margin: 0;
+    font-size: 16px;
+}
+
+/* Staggered load system setup parameters */
+.console-reveal-card {
+    opacity: 0;
+    transform: translateY(40px);
+    will-change: opacity, transform; 
+    
+    transition: opacity 1s cubic-bezier(0.215, 0.610, 0.355, 1), 
+                transform 1s cubic-bezier(0.215, 0.610, 0.355, 1);
+}
+
+.console-reveal-card.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.card-delay-1 { transition-delay: 0s; }
+.card-delay-2 { transition-delay: 0.08s; }
+.card-delay-3 { transition-delay: 0.16s; }
+.card-delay-4 { transition-delay: 0.24s; }
+
+
+/* ==========================================================================
+   VIVA SPECIAL: MOBILE RESPONSIVENESS STYLES
+   ========================================================================== */
+
+/* Jab screen mid-range size par ho jaise tablets ya screens (max-width: 992px) */
+@media (max-width: 992px) {
+    .dev-console {
+        grid-template-columns: repeat(2, 1fr); /* VIVA QUESTION: 4 columns ko choti screen par 2x2 grid mein tod diya taaki balance bana rahe */
+        gap: 20px;
+    }
+}
+
+/* Jab display windows pure mobile sizing standard par ho (max-width: 576px) */
+@media (max-width: 576px) {
+    .dev-console {
+        grid-template-columns: 1fr; /* VIVA QUESTION: Mobile par space bilkul kam hone par poore rows single linear stack kar diye */
+        margin: 60px auto;
+        padding: 0 20px;
+        gap: 16px;
+    }
+
+    .console-card {
+        padding: 25px; /* Adjusting margins inside card boxes for layout comfort */
+    }
+
+    .console-card h2 {
+        font-size: 32px; /* Slight scaling update to keep typography proportional */
+    }
+}

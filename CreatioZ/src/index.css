@@ -1,0 +1,59 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#050505;
+  font-family:Arial, Helvetica, sans-serif;
+  color:white;
+}
+
+/* Purple Glow Left */
+
+body::before{
+  content:"";
+
+  position:fixed;
+
+  width:400px;
+  height:400px;
+
+  border-radius:50%;
+
+  background:#ff00aa;
+
+  filter:blur(180px);
+
+  opacity:.18;
+
+  top:-100px;
+  left:-100px;
+
+  z-index:-1;
+}
+
+/* Purple Glow Right */
+
+body::after{
+  content:"";
+
+  position:fixed;
+
+  width:400px;
+  height:400px;
+
+  border-radius:50%;
+
+  background:#7b2cff;
+
+  filter:blur(180px);
+
+  opacity:.18;
+
+  right:-100px;
+  top:200px;
+
+  z-index:-1;
+}

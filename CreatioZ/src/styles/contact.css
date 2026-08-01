@@ -1,0 +1,159 @@
+/* ==========================================================================
+   DESKTOP BASE DESIGN (Aapka original structural layout)
+   ========================================================================== */
+
+.contact-form-section {
+    max-width: 1200px;
+    margin: 120px auto;
+    padding: 0 30px;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.contact-info {
+    flex: 1;
+}
+
+.contact-tag {
+    color: #b84cff;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.contact-info h2 {
+    font-size: 50px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+    font-weight: 800;
+    color: white;
+}
+
+.contact-info p {
+    color: #bdbdbd;
+    line-height: 1.8;
+}
+
+/* Glassmorphism configuration container layout */
+.contact-form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 35px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.contact-form:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 40px rgba(184, 76, 255, 0.15);
+}
+
+.contact-form input,
+.contact-form textarea {
+    background: rgba(255, 255, 255, 0.05);
+    border: none;
+    outline: none;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form input:hover,
+.contact-form textarea:hover {
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 0 12px rgba(184, 76, 255, 0.3);
+}
+
+.contact-form button {
+    border: none;
+    cursor: pointer;
+    padding: 15px;
+    border-radius: 10px;
+    color: white;
+    font-weight: 600;
+    font-size: 16px;
+    background: linear-gradient(90deg, #ff3cac, #784ba0);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 0 20px rgba(255, 60, 172, 0.3);
+}
+
+.contact-form button:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 35px rgba(255, 60, 172, 0.6);
+}
+
+/* Scroll reveal parameters logic triggers definitions */
+.contact-reveal-text {
+    opacity: 0;
+    transform: translateX(-40px);
+    will-change: opacity, transform; 
+    transition: opacity 1.3s cubic-bezier(0.215, 0.610, 0.355, 1), 
+                transform 1.3s cubic-bezier(0.215, 0.610, 0.355, 1);
+}
+
+.contact-reveal-text.active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.contact-reveal-form {
+    opacity: 0;
+    transform: translateY(50px);
+    will-change: opacity, transform;
+    transition: opacity 1.5s cubic-bezier(0.215, 0.610, 0.355, 1), 
+                transform 1.5s cubic-bezier(0.215, 0.610, 0.355, 1);
+}
+
+.contact-reveal-form.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* ==========================================================================
+   VIVA SPECIAL: MOBILE RESPONSIVENESS STYLES
+   ========================================================================== */
+
+@media (max-width: 768px) {
+    /* VIVA QUESTION: Flex-direction row se column stack ho gayi taaki text aur form upar-niche set ho jayein */
+    .contact-form-section {
+        flex-direction: column;
+        margin: 60px auto;
+        padding: 0 20px;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .contact-info h2 {
+        font-size: 36px; /* Font adjust to fit narrower viewport boundaries */
+    }
+
+    .contact-form {
+        width: 100%;
+        box-sizing: border-box; /* Form elements stretch nicely to mobile screen edges */
+        padding: 25px 20px; /* Reduces excessive desktop padding inside card layers */
+    }
+
+    /* Mobile UX Scroll optimization transitions override */
+    .contact-reveal-text {
+        transform: translateY(30px); /* VIVA QUESTION: Mobile par horizontal left swipe bad lagta hai, isliye isko vertical fade-up kiya screen view flow ke liye */
+    }
+    
+    .contact-reveal-text.active {
+        transform: translateY(0);
+    }
+}
+
+
+
+

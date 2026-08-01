@@ -1,0 +1,208 @@
+/* Navbar Main Wrapper */
+.navbar {
+    width: 100%;
+    max-width: 1200px;
+    margin: 20px auto 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 32px;
+    
+    background: rgba(10, 10, 12, 0.4); 
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 16px;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37),
+                inset 0 1px 0 0 rgba(255, 255, 255, 0.05);
+    
+    /* SCROLL FIXED: Isko relative kar diya taaki yeh upar hi rahe, scroll ke sath neeche na aaye */
+    position: relative; 
+    z-index: 1000;
+}
+
+/* Logo Wrapper */
+.logo-link {
+    text-decoration: none;
+    display: inline-block;
+}
+
+/* Premium Dual-Tone Logo */
+.logo {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.logo span {
+    background: linear-gradient(135deg, #b84cff, #ff3cac);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 26px;
+}
+
+.logo:hover {
+    transform: scale(1.03);
+}
+
+/* Smooth Menu Links (Desktop) */
+.nav-links {
+    display: flex;
+    gap: 36px;
+    list-style: none;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    position: relative;
+    padding: 6px 0;
+    transition: color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Modern Sliding Underline Effect */
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #b84cff, #ff3cac);
+    transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 2px;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* Sleek Glowing Gradient Button */
+.register-btn {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 10px 24px;
+    border-radius: 10px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    background: linear-gradient(90deg, #ff3cac, #784ba0);
+    background-size: 100% 100%;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 15px rgba(255, 60, 172, 0.2);
+}
+
+.register-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(184, 76, 255, 0.4);
+    border-color: rgba(255, 255, 255, 0.25);
+}
+
+.register-btn:active {
+    transform: translateY(0);
+}
+
+.mobile-btn-container {
+    display: none;
+}
+
+/* ==========================================================================
+   FULL MOBILE RESPONSIVENESS STYLES
+   ========================================================================== */
+@media (max-width: 768px) {
+    .navbar {
+        width: 90%;
+        margin: 15px auto 0 auto;
+        padding: 14px 20px;
+    }
+
+    .desktop-btn {
+        display: none;
+    }
+
+    /* Hamburger Menu Styles */
+    .hamburger {
+        display: block;
+        cursor: pointer;
+    }
+
+    .bar {
+        display: block;
+        width: 25px;
+        height: 3px;
+        margin: 5px auto;
+        transition: all 0.3s ease-in-out;
+        background-color: white;
+        border-radius: 2px;
+    }
+
+    .hamburger.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+    .hamburger.active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    .hamburger.active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    /* FULL MOBILE VIEW: Ab menu full screen ke hisab se top se drop hogi aur clean dikhegi */
+    .nav-links {
+        position: absolute;
+        left: 0;
+        top: 75px; /* Navbar ke bilkul neeche se shuru ho */
+        width: 100%; /* Full responsiveness ke liye width 100% kar di */
+        flex-direction: column;
+        background: rgba(15, 15, 20, 0.98); /* Solid dark glass blur */
+        backdrop-filter: blur(25px);
+        -webkit-backdrop-filter: blur(25px);
+        border-radius: 14px;
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        padding: 35px 20px;
+        gap: 28px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.7);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-10px);
+        transition: all 0.3s ease-in-out;
+    }
+
+    /* Active state trigger */
+    .nav-links.mobile-active {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    .nav-links a {
+        font-size: 16px;
+        font-weight: 600;
+        color: rgba(255, 255, 255, 0.85);
+    }
+
+    .mobile-btn-container {
+        display: block;
+        width: 100%;
+        max-width: 280px; /* Button zyada lamba na ho mobile par */
+        margin: 10px auto 0 auto;
+    }
+
+    .mobile-only-btn {
+        width: 100%;
+        padding: 12px;
+    }
+}

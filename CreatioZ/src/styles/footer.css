@@ -1,0 +1,276 @@
+/* ==========================================================================
+   MAIN FOOTER DESIGN (Aapka original layout codes)
+   ========================================================================== */
+
+.footer {
+    max-width: 1200px;
+    margin: 160px auto 20px; 
+    padding: 60px 40px 20px;
+    background: rgba(255, 255, 255, 0.02); 
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 30px; 
+    backdrop-filter: blur(10px);
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.footer::before {
+    content: '';
+    position: absolute;
+    top: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 300px;
+    height: 100px;
+    background: radial-gradient(circle, rgba(184, 76, 255, 0.15) 0%, transparent 70%);
+    pointer-events: none; 
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr; 
+    gap: 60px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08); 
+}
+
+.footer-col h3 {
+    font-size: 18px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+    color: #ffffff;
+    font-weight: 700;
+    position: relative;
+}
+
+.footer-col h3::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 30px;
+    height: 2px;
+    background: #b84cff; 
+}
+
+/* Logo link default underline decoration text remove */
+.footer-logo-link {
+    text-decoration: none;
+    color: inherit;
+    display: inline-block;
+}
+
+.footer-logo {
+    font-size: 30px;
+    font-weight: 900;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.footer-logo span {
+    color: #ff3cac; 
+}
+
+.footer-desc {
+    color: #bdbdbd;
+    line-height: 1.7;
+    font-size: 15px;
+    max-width: 400px;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.footer-socials a {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    text-decoration: none;
+    /* Cubic-bezier transition ko mazeed smooth premium bounce diya hai */
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* Universal hover fallback (Agar koi alag icon ho) */
+.footer-socials a:hover {
+    transform: translateY(-5px) scale(1.05);
+    background: linear-gradient(90deg, #ff3cac, #784ba0); 
+    box-shadow: 0 5px 20px rgba(255, 60, 172, 0.4);
+    border-color: transparent;
+}
+
+/* ==========================================================================
+   PREMIUM HOVER ADDITIONS: BRAND SPECIFIC SPLASH EFFECT CODES
+   ========================================================================== */
+
+/* 1. INSTAGRAM (Aapka original premium splash gradient) */
+.footer-socials a.insta-icon-btn:hover,
+.footer-socials a[href*="instagram"]:hover {
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888) !important;
+    box-shadow: 0 5px 20px rgba(220, 39, 67, 0.5) !important;
+    border-color: transparent !important;
+}
+
+/* 2. GITHUB: Dark Metallic Glow */
+.footer-socials a[href*="github"]:hover {
+    background: #24292e !important;
+    color: #fff !important;
+    border-color: rgba(255, 255, 255, 0.3) !important;
+    box-shadow: 0 5px 20px rgba(255, 255, 255, 0.2) !important;
+}
+
+/* 3. LINKEDIN: Corporate Royal Blue Splash */
+.footer-socials a[href*="linkedin"]:hover {
+    background: #0077b5 !important;
+    color: #fff !important;
+    box-shadow: 0 5px 20px rgba(0, 119, 181, 0.5) !important;
+    border-color: transparent !important;
+}
+
+/* 4. TWITTER / X: Iconic Sky Blue Aura */
+.footer-socials a[href*="twitter"]:hover,
+.footer-socials a[href*="x.com"]:hover {
+    background: #1da1f2 !important;
+    color: #fff !important;
+    box-shadow: 0 5px 20px rgba(29, 161, 242, 0.5) !important;
+    border-color: transparent !important;
+}
+
+/* Hover par icons ke andar image/svg elements ki brightness enhance karne ke liye */
+.footer-socials a:hover img,
+.footer-socials a:hover svg {
+    filter: brightness(1.2);
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+/* ==========================================================================
+   REST OF YOUR ORIGINAL LAYOUT STYLES
+   ========================================================================== */
+
+.footer-links-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links-grid a {
+    color: #bdbdbd;
+    text-decoration: none;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    display: inline-block;
+    width: fit-content;
+}
+
+.footer-links-grid a:hover {
+    color: #b84cff; 
+    transform: translateX(5px); 
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 25px;
+    font-size: 14px;
+    color: #8c8c8c;
+}
+
+.footer-bottom-links {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-bottom-links a {
+    color: #8c8c8c;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-bottom-links a:hover {
+    color: white;
+}
+
+.footer-reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    will-change: opacity, transform;
+    transition: opacity 1.2s cubic-bezier(0.215, 0.610, 0.355, 1), 
+                transform 1.2s cubic-bezier(0.215, 0.610, 0.355, 1);
+}
+
+.footer-reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* ==========================================================================
+    VIVA SPECIAL: RESPONSIVE MEDIA QUERIES (Sirf Screen Fix Sizing)
+   ========================================================================== */
+
+@media (max-width: 768px) {
+    .footer {
+        margin: 80px 15px 20px 15px; 
+        padding: 40px 20px 20px 20px;
+        border-radius: 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr; 
+        gap: 40px;
+        text-align: center;
+        padding-bottom: 30px;
+    }
+
+    .footer-col h3::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .footer-desc {
+        margin: 0 auto;
+    }
+
+    .footer-socials {
+        justify-content: center; 
+    }
+
+    .footer-links-grid a {
+        width: 100%;
+        text-align: center;
+    }
+
+    .footer-links-grid a:hover {
+        transform: translateY(-2px); 
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+        padding-top: 20px;
+    }
+
+    .footer-bottom-links {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-bottom-links {
+        flex-direction: column; 
+        gap: 10px;
+    }
+}

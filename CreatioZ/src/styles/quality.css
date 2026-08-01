@@ -1,0 +1,162 @@
+/* ==========================================================================
+   DESKTOP STYLES (Aapki original styling bina kisi badlao ke)
+   ========================================================================== */
+
+.quality {
+    max-width: 1200px;
+    margin: 160px auto;
+    padding: 0 30px;
+    color: white;
+}
+
+.heading-wrapper {
+    display: inline-block;
+    margin-bottom: 80px;
+}
+
+.quality-heading {
+    font-size: 60px;
+    line-height: 1.1;
+    font-weight: 800;
+    margin: 0;
+    white-space: nowrap; 
+    color: #ffffff;
+    
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), 
+                text-shadow 0.4s ease, 
+                color 0.4s ease,
+                opacity 1.2s ease,
+                letter-spacing 1.2s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.quality-heading:hover {
+    color: #ff3cac; 
+    text-shadow: 0 0 20px rgba(255, 60, 172, 0.6), 
+                 0 0 40px rgba(120, 75, 160, 0.4);
+    transform: scale(1.02) translateY(-2px); 
+    cursor: default;
+}
+
+/* Symmetric 2 Columns Grid Configuration */
+.quality-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(18px);
+    border-radius: 18px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.glass-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 30px rgba(184, 76, 255, 0.3);
+    transition: 0.4s ease;
+}
+
+.glass-card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.glass-card p {
+    color: #cfcfcf;
+    line-height: 1.7;
+}
+
+.neon-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 14px 28px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(90deg, #ff3cac, #784ba0);
+    box-shadow: 0 0 20px rgba(255, 60, 172, 0.4);
+}
+
+.neon-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 35px rgba(255, 60, 172, 0.6);
+    transition: 0.3s ease;
+}
+
+/* Scroll reveal transition timings for blocks */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Scroll compression transition state for heading typography */
+.reveal-typewriter-left {
+    opacity: 0;
+    letter-spacing: -5px; 
+}
+
+.reveal-typewriter-left.active {
+    opacity: 1;
+    letter-spacing: normal; 
+}
+
+
+/* ==========================================================================
+   VIVA SPECIAL: MOBILE RESPONSIVENESS STYLES
+   ========================================================================== */
+
+/* Jab viewport tablets aur landscape settings par ho (max-width: 992px) */
+@media (max-width: 992px) {
+    .quality-heading {
+        font-size: 46px; /* Text scaling optimized for viewport wrappers */
+    }
+    .quality-container {
+        gap: 40px; /* Reduces column spacing gaps to save layout room */
+    }
+}
+
+/* Jab website pure smartphone screens par run ho (max-width: 768px) */
+@media (max-width: 768px) {
+    .quality {
+        margin: 80px auto; /* Section standard margins normal down kiye padding safe boundaries ke liye */
+        padding: 0 20px;
+    }
+
+    .heading-wrapper {
+        margin-bottom: 40px;
+        width: 100%;
+        text-align: center; /* Center aligns typography header */
+    }
+
+    .quality-heading {
+        font-size: 32px; /* Text wrapper fits exact mobile widths */
+        white-space: normal; /* VIVA QUESTION: Nowrap hata kar normal kiya taaki long line mobile screen se baahir na nikle balkay automatic breaks ho jaye */
+        word-wrap: break-word;
+    }
+
+    /* Transforming 2-column layout into a single vertical stream */
+    .quality-container {
+        grid-template-columns: 1fr; /* VIVA QUESTION: Grid blocks ko dual column standard '1fr 1fr' se single stack stream '1fr' kiya */
+        gap: 0px; /* Vertical stream rows card gap logic handles via card margin bottom */
+    }
+
+    .glass-card {
+        padding: 20px; /* Slight scale down to give room inside screen borders */
+    }
+
+    .neon-btn {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center; /* Button spans full width of screen flow for accessibility */
+        margin-bottom: 40px; /* Adds spatial separation before right side column cards flow begins */
+    }
+}

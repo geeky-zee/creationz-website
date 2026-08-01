@@ -1,0 +1,332 @@
+/* ==========================================================================
+   SERVICES PAGE WRAPPER & CORE STRUCTURAL LAYOUT
+   ========================================================================== */
+.services-page-wrapper {
+    background: #000000;
+    color: #ffffff;
+    min-height: 100vh;
+    padding: 140px 40px 100px;
+    position: relative;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.services-page-wrapper *, 
+.services-page-wrapper *::before, 
+.services-page-wrapper *::after {
+    box-sizing: border-box !important;
+}
+
+/* ==========================================================================
+   TOP MINI NAVIGATION BAR
+   ========================================================================== */
+.services-top-nav {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+.services-nav-logo {
+    font-size: 26px;
+    font-weight: 900;
+    color: white;
+    text-decoration: none;
+    letter-spacing: 1px;
+    transition: transform 0.3s ease;
+}
+
+.services-nav-logo span {
+    color: #ff3cac;
+}
+
+.services-nav-logo:hover {
+    transform: scale(1.02);
+}
+
+.services-nav-back-btn {
+    color: #bdbdbd;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+    padding: 8px 18px;
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.services-nav-back-btn:hover {
+    color: white;
+    background: rgba(255, 255, 255, 0.08);
+    border-color: #b84cff;
+    box-shadow: 0 0 15px rgba(184, 76, 255, 0.2);
+}
+
+/* Background Atmospheric Glows */
+.services-glow-top-left {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    top: -100px;
+    left: -150px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(184, 76, 255, 0.12) 0%, transparent 70%);
+    filter: blur(80px);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.services-glow-bottom-right {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    bottom: -150px;
+    right: -150px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255, 60, 172, 0.1) 0%, transparent 70%);
+    filter: blur(90px);
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* ==========================================================================
+   HEADER INTRODUCTION BLOCK
+   ========================================================================== */
+.services-header-container {
+    max-width: 800px;
+    margin: 20px auto 60px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.services-badge {
+    color: #b84cff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 6px 16px;
+    background: rgba(184, 76, 255, 0.08);
+    border: 1px solid rgba(184, 76, 255, 0.2);
+    border-radius: 50px;
+}
+
+.services-main-title {
+    font-size: 56px;
+    font-weight: 900;
+    margin: 10px 0 20px;
+    letter-spacing: -1px;
+    line-height: 1.1;
+}
+
+.services-main-title span {
+    background: linear-gradient(90deg, #ff3cac, #b84cff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.services-subtitle {
+    font-size: 17px;
+    color: #bdbdbd;
+    line-height: 1.7;
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+/* ==========================================================================
+   SERVICES GRID MASONRY LAYOUT (Clean Balanced Matrix)
+   ========================================================================== */
+.services-grid-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Balance Layout Matrix */
+    gap: 30px;
+    position: relative;
+    z-index: 1;
+}
+
+/* ==========================================================================
+   PREMIUM GLASSMORPHISM SERVICE CARD INTERNALS
+   ========================================================================== */
+.service-card-premium {
+    background: rgba(255, 255, 255, 0.015);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 35px;
+    backdrop-filter: blur(12px);
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    opacity: 0;
+    transform: translateY(30px);
+    animation: serviceCardFadeUp 0.6s cubic-bezier(0.165, 0.84, 0.44, 1) forwards;
+}
+
+@keyframes serviceCardFadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.service-card-premium::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(255,255,255,0.02) 0%, transparent 100%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.service-card-premium:hover {
+    transform: translateY(-6px);
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.card-style-uiux:hover { border-color: rgba(184, 76, 255, 0.35); box-shadow: 0 15px 35px rgba(184, 76, 255, 0.06); }
+.card-style-webdev:hover { border-color: rgba(255, 60, 172, 0.35); box-shadow: 0 15px 35px rgba(255, 60, 172, 0.06); }
+.card-style-brand:hover { border-color: rgba(0, 229, 255, 0.35); box-shadow: 0 15px 35px rgba(0, 229, 255, 0.06); }
+.card-style-marketing:hover { border-color: rgba(255, 154, 60, 0.35); box-shadow: 0 15px 35px rgba(255, 154, 60, 0.06); }
+.card-style-consult:hover { border-color: rgba(60, 255, 144, 0.35); box-shadow: 0 15px 35px rgba(60, 255, 144, 0.06); }
+
+.service-card-inner {
+    position: relative;
+    z-index: 1;
+}
+
+/* ICON BOX DECORATION */
+.service-icon-box {
+    width: 54px;
+    height: 54px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-bottom: 22px;
+    transition: all 0.4s ease;
+}
+
+.card-style-uiux .service-icon-box { color: #b84cff; }
+.card-style-webdev .service-icon-box { color: #ff3cac; }
+.card-style-brand .service-icon-box { color: #00e5ff; }
+.card-style-marketing .service-icon-box { color: #ff9a3c; }
+.card-style-consult .service-icon-box { color: #3cff90; }
+
+.service-card-premium:hover .service-icon-box {
+    transform: rotate(360deg) scale(1.02);
+    background: white;
+}
+.card-style-uiux:hover .service-icon-box { color: #000; box-shadow: 0 0 15px #b84cff; }
+.card-style-webdev:hover .service-icon-box { color: #000; box-shadow: 0 0 15px #ff3cac; }
+.card-style-brand:hover .service-icon-box { color: #000; box-shadow: 0 0 15px #00e5ff; }
+.card-style-marketing:hover .service-icon-box { color: #000; box-shadow: 0 0 15px #ff9a3c; }
+.card-style-consult:hover .service-icon-box { color: #000; box-shadow: 0 0 15px #3cff90; }
+
+/* CONTENT DETAILS ELEMENTS */
+.service-title-text {
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 12px;
+    letter-spacing: -0.5px;
+}
+
+.service-description-text {
+    color: #aeaeae;
+    line-height: 1.6;
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+.service-divider-line {
+    height: 1px;
+    background: linear-gradient(90deg, rgba(255,255,255,0.06) 0%, transparent 100%);
+    margin-bottom: 22px;
+}
+
+/* ==========================================================================
+   SUB-SERVICES PILLS STYLING BLOCK
+   ========================================================================== */
+.sub-services-header {
+    font-size: 13px;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.sub-services-blocks-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.sub-service-tag-pill {
+    padding: 8px 14px;
+    background: rgba(255, 255, 255, 0.015);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    border-radius: 10px;
+    font-size: 13px;
+    color: #cccccc;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.pill-dot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.25);
+    transition: all 0.3s ease;
+}
+
+.service-card-premium:hover .sub-service-tag-pill {
+    background: rgba(255, 255, 255, 0.03);
+    border-color: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+}
+
+.card-style-uiux:hover .pill-dot { background: #b84cff; box-shadow: 0 0 6px #b84cff; }
+.card-style-webdev:hover .pill-dot { background: #ff3cac; box-shadow: 0 0 6px #ff3cac; }
+.card-style-brand:hover .pill-dot { background: #00e5ff; box-shadow: 0 0 6px #00e5ff; }
+.card-style-marketing:hover .pill-dot { background: #ff9a3c; box-shadow: 0 0 6px #ff9a3c; }
+.card-style-consult:hover .pill-dot { background: #3cff90; box-shadow: 0 0 6px #3cff90; }
+
+
+/* ==========================================================================
+   VIVA RESPONSIVE MEDIA QUERIES (Anti Overflow)
+   ========================================================================== */
+@media (max-width: 992px) {
+    .services-main-title { font-size: 44px; }
+    .services-grid-container { gap: 20px; }
+    .service-card-premium { padding: 25px; }
+    .services-top-nav { padding: 20px; }
+}
+
+@media (max-width: 768px) {
+    .services-page-wrapper { padding: 120px 20px 60px; }
+    .services-main-title { font-size: 34px; }
+    .services-grid-container { grid-template-columns: 1fr; }
+    .sub-service-tag-pill { width: 100%; }
+    .services-top-nav { flex-direction: row; gap: 10px; }
+    .services-nav-logo { font-size: 22px; }
+}
+
