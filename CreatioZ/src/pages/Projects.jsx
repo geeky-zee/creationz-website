@@ -48,7 +48,7 @@ const Projects = () => {
       liveLink: "https://inboxiqai.vercel.app/",
       githubLink: "https://github.com/juni-mahar/InboxIQ-AI",
       tags: ["n8n", "NextJs", "OAuth 2.0","API 2.5Flash"," PostgreSQL","Tailwind CSS","Vercel"],
-      img: "inboxai.png" // 🟢 Khali chor diya hai, aap jab path daalein ge toh auto-align ho jayegi
+      img: "/images/inboxai.png" // 🟢 Khali chor diya hai, aap jab path daalein ge toh auto-align ho jayegi
     },
 
     {
@@ -58,7 +58,7 @@ const Projects = () => {
       liveLink: "https://google.com",
       githubLink: "https://github.com/geeky-zee/Digital-Expense-Tracker",
       tags: ["React Native Cli","Android" ,"Firestore","Firebase","CRUD","JavaScript","Ui/Ux"],
-      img: "todo.png" // 🟢 Khali chor diya hai
+      img: "/images/todo.png" // 🟢 Khali chor diya hai
      },
 
 
@@ -70,7 +70,7 @@ const Projects = () => {
       liveLink: "https://zeshan-s-portfolio.vercel.app/",
       githubLink: "https://github.com/geeky-zee/Zeshan-s-Portfolio",
       tags: ["React", "Vite", "Tailwind CSS","JavaScript","Vercel"],
-      img: "portfolio.png" // 🟢 Khali chor diya hai
+      img: "/images/portfolio.png" // 🟢 Khali chor diya hai
     },
 
     {
@@ -80,7 +80,7 @@ const Projects = () => {
       liveLink: "https://google.com",
       githubLink: "https://github.com/geeky-zee/Digital-Expense-Tracker",
       tags: ["JavaScript", "UX Architecture","Html","CSS","Reset Functionality"],
-      img: "expensetrk.png" // 🟢 Khali chor diya hai
+      img: "/images/expensetrk.png" // 🟢 Khali chor diya hai
     }
   ];
 

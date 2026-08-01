@@ -74,7 +74,7 @@ function Hero() {
       {/* Right Side Image Placement Grid */}
       <div className="hero-right">
         <img
-          src="hero.jpeg"
+          src="/images/hero.jpeg"
           alt="business"
         />
       </div>
