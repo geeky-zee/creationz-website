@@ -43,12 +43,12 @@ const About = () => {
 
   const teamMembers = [
     {
-      name: " Kanzul Eman ",
+      name: "Looking for this role",
       role: "UI/UX Designer",
       detail: "Crafting immersive digital interfaces balancing high visual aesthetics.",
       portfolio: "https://www.google.com",
-      linkedin: "https://www.linkedin.com/in/kanzuleman1945/",
-      github: "https://github.com/kanzuleman1945",
+      linkedin: "https://www.linkedin.com",
+      github: "https://www.github.com",
       img: ""
     },
     {
@@ -61,12 +61,12 @@ const About = () => {
       img: "zeshan.jpeg"
     },
     {
-      name: "Looking for this role",
+      name: "Kanzul Eman",
       role: "Front-end Developer",
       detail: "Empowering modern websites with state-of-the-art React+Vite.",
-      portfolio: "https://www.google.com",
-      linkedin: "https://www.linkedin.com",
-      github: "https://www.github.com",
+      portfolio: "https://kanzul-portfolio.vercel.app/",
+      linkedin: "https://www.linkedin.com/in/kanzuleman1945/",
+      github: "https://github.com/kanzuleman1945",
       img: ""
     }
   ];
