@@ -102,13 +102,13 @@ function DeveloperConsole() {
 
       {/* Card 3: Team with fast staggered delay 3 */}
       <div className="console-card console-reveal-card card-delay-3">
-        <h2><Counter target={3} /></h2>
+        <h2><Counter target={10} /></h2>
         <p>Team Members</p>
       </div>
 
       {/* Card 4: Experience with fast staggered delay 4 */}
       <div className="console-card console-reveal-card card-delay-4">
-        <h2><Counter target={2} /></h2>
+        <h2><Counter target={3} /></h2>
         <p>Years Experience</p>
       </div>
 

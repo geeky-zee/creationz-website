@@ -153,9 +153,9 @@ const Contact = () => {
                         <h4>Follow Our Updates</h4>
                         {/* Mobile view dynamic center alignment flags */}
                         <div className="contact-social-links" style={isMobile ? { display: 'flex', justifyContent: 'center', gap: '12px' } : {}}>
-                            <a href="https://www.instagram.com/creationz.20?igsh=MTVtbnQ5cXNra2x3aA%3D%3D&utm_source=qr" className="contact-insta" target="_blank" rel="noreferrer"><i className="fab fa-instagram"></i></a>
+                            <a href="https://www.instagram.com/creationz.agency?igsh=bGxkYnh5bmFiMjM3&utm_source=qr" className="contact-insta" target="_blank" rel="noreferrer"><i className="fab fa-instagram"></i></a>
                             <a href="https://github.com/geeky-zee" className="contact-github" target="_blank" rel="noreferrer"><i className="fab fa-github"></i></a>
-                            <a href="https://www.linkedin.com/in/muhammad-zeshan-1a2b9a324/" className="contact-linkedin" target="_blank" rel="noreferrer"><i className="fab fa-linkedin"></i></a>
+                            <a href="https://www.linkedin.com/company/creationzagency/" className="contact-linkedin" target="_blank" rel="noreferrer"><i className="fab fa-linkedin"></i></a>
                             <a href="https://twitter.com" className="contact-twitter" target="_blank" rel="noreferrer"><i className="fab fa-twitter"></i></a>
                         </div>
                     </div>

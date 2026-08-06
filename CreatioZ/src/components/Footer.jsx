@@ -48,14 +48,14 @@ function Footer() {
           
           {/* Social Media Links with Icons (INSTAGRAM INCLUDED!) */}
           <div className="footer-socials">
-            <a href="https://www.linkedin.com/in/muhammad-zeshan-1a2b9a324/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+            <a href="https://www.linkedin.com/company/creationzagency/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
               <i className="fab fa-linkedin-in"></i>
             </a>
             <a href="https://github.com/geeky-zee?tab=overview&from=2024-12-01&to=2024-12-31" target="_blank" rel="noreferrer" aria-label="GitHub">
               <i className="fab fa-github"></i>
             </a>
             {/* INSTAGRAM ADDED: Jese baki links lagay hue thay bilkul wese hi insta chipka diya */}
-            <a href="https://www.instagram.com/creationz.20?igsh=MTVtbnQ5cXNra2x3aA%3D%3D&utm_source=qr" target="_blank" rel="noreferrer" aria-label="Instagram" className="insta-icon-btn">
+            <a href="https://www.instagram.com/creationz.agency?igsh=bGxkYnh5bmFiMjM3&utm_source=qr" target="_blank" rel="noreferrer" aria-label="Instagram" className="insta-icon-btn">
               <i className="fab fa-instagram"></i>
             </a>
             <a href="https://twitter.com" target="_blank" rel="noreferrer" aria-label="Twitter">

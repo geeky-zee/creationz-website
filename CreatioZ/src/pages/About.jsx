@@ -41,6 +41,7 @@ const About = () => {
     }
   };
 
+  // Team data preserved for future use
   const teamMembers = [
     {
       name: "Looking for this role",
@@ -74,7 +75,7 @@ const About = () => {
   return (
     <div className="about-container">
       
-      {/* Top Header (Size adjusted to be slightly smaller and compact) */}
+      {/* Top Header */}
       <header className="about-nav-header">
         <Link to="/" className="brand-logo clickable-logo">
           Creation<span className="logo-accent">Z</span>
@@ -90,7 +91,6 @@ const About = () => {
         <h1 ref={addToRef} className="about-title scroll-reveal-item">
           Our Story & <span className="highlight-text">Philosophy</span>
         </h1>
-        {/* Added 'no-scroll-back' class here */}
         <p ref={addToRef} className="about-description scroll-reveal-item no-scroll-back">
           We don't just sell or develop blindly; we curate digital experiences. At CreationZ, 
           our vision is to eliminate the noise and deliver high-conversion aesthetic layouts 
@@ -98,7 +98,42 @@ const About = () => {
         </p>
       </section>
 
-      {/* Team Section */}
+      {/* NEW SECTION: Company Capabilities & Professional Overview */}
+      <section className="team-section">
+        <h2 ref={addToRef} className="team-section-title scroll-reveal-item">
+          Core Capabilities & <span className="highlight-text">Focus</span>
+        </h2>
+        
+        <div className="team-grid">
+          <div ref={addToRef} className="team-card scroll-reveal-item">
+            <h3 className="member-name">Web Engineering</h3>
+            <span className="member-role">React & Next.js Solutions</span>
+            <p className="member-detail">
+              Architecting fast, scalable, and responsive web applications with modular components, dynamic APIs, and modern performance standards.
+            </p>
+          </div>
+
+          <div ref={addToRef} className="team-card scroll-reveal-item">
+            <h3 className="member-name">Mobile Development</h3>
+            <span className="member-role">React Native Cross-Platform</span>
+            <p className="member-detail">
+              Delivering cross-platform Android and iOS applications focused on fluid UI performance, seamless backend integration, and end-to-end reliability.
+            </p>
+          </div>
+
+          <div ref={addToRef} className="team-card scroll-reveal-item">
+            <h3 className="member-name">AI & Workflow Automation</h3>
+            <span className="member-role">Intelligent Business Agents</span>
+            <p className="member-detail">
+              Integrating n8n workflows, LLM APIs, and custom databases to automate complex business processes and smart data sorting.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* =========================================================================
+          MEET THE MINDS SECTION (TEMPORARILY COMMENTED OUT FOR FUTURE EXPANSION)
+          =========================================================================
       <section className="team-section">
         <h2 ref={addToRef} className="team-section-title scroll-reveal-item">Meet The Minds</h2>
         
@@ -140,6 +175,7 @@ const About = () => {
           ))}
         </div>
       </section>
+      ========================================================================= */}
     </div>
   );
 };
