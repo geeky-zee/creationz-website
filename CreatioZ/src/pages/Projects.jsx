@@ -41,6 +41,19 @@ const Projects = () => {
   };
 
   const projectData = [
+
+     {
+      title: "MONKI AI",
+      category: "SMART AI ChatBot",
+      description: "A smart custom AI chatbot (Monki AI) that leverages advanced natural language processing to provide intelligent, context-aware responses, enhancing user engagement and support",
+      liveLink: "https://monkiai.streamlit.app/?utm_medium=oembed",
+      githubLink: "https://github.com/geeky-zee/Monki-Ai-Chatbot",
+      tags: ["Python", "Streamlit", "Groq API","GPT-OSS-20B"," Pillow","python-dotenv","Streamlit Community Cloud"],
+      img: "/images/monkiai.jpeg" // 🟢 Khali chor diya hai, aap jab path daalein ge toh auto-align ho jayegi
+    },
+
+
+
     {
       title: "INBOX IQ AI",
       category: "Ai AGENTIC SOFTWARE & WEB APP",
