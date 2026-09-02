@@ -68,7 +68,7 @@ const Projects = () => {
       title: "TASK MANAGER APP (ToDo)",
       category: "MOBILE DEVELOPMENT",
       description: "Advanced task management app featuring modern user interface, intelligent task organization, priority management, due date tracking, and a seamless productivity-focused experience designed to simplify daily workflow and maximize efficiency.",
-      liveLink: "https://appetize.io/app/b_2f2u4a6gilwibb2bfpbyu3pp6a",
+      liveLink: "https://appetize.io/embed/b_2f2u4a6gilwibb2bfpbyu3pp6a",
       githubLink: "https://github.com/geeky-zee/Digital-Expense-Tracker",
       tags: ["React Native Cli","Android" ,"Firestore","Firebase","CRUD","JavaScript","Ui/Ux"],
       img: "/images/todo.png" // 🟢 Khali chor diya hai
