@@ -42,6 +42,19 @@ const Projects = () => {
 
   const projectData = [
 
+
+{
+      title: "ToneCraft Web",
+      category: "AI Copywriting Assistant",
+      description: "Turn any product description into platform-ready marketing copy instantly. Choose your platform (Instagram, LinkedIn, TikTok, Email & more), pick a tone, and let AI craft the perfect message — tailored, fast, and consistent every time.",
+      liveLink: "https://tonecraft-sqwd.onrender.com/",
+      githubLink: "https://github.com/geeky-zee/Tonecraft",
+      tags: ["Python", "Flask", "Groq API","GPT-OSS-20B","Render","Vanilla JavaScript","CSS3"],
+      img: "/images/tonecraft.jpeg" // 🟢 Khali chor diya hai, aap jab path daalein ge toh auto-align ho jayegi
+    },
+
+
+
      {
       title: "MONKI AI",
       category: "SMART AI ChatBot",
